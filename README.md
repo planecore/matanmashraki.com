@@ -1,10 +1,24 @@
-# My Personal Website
+# matanmashraki.com
 
-Available on https://matanmashraki.com
+My personal website, available at https://matanmashraki.com.
 
-<img src="http://assets.matanmashraki.com/website-preview.png"></img>
+Plain HTML and CSS in `public/`. No build step, no JavaScript, no dependencies.
 
-## Technologies
-- Frontend: [React with Next.js](https://nextjs.org/)
-- Data Source: [Airtable](https://airtable.com/)
-- UI: [Geist](https://github.com/geist-org/react)
+## Local development
+
+```bash
+npx wrangler dev
+```
+
+or any static file server, e.g. `python3 -m http.server -d public 8000`.
+
+## Deployment
+
+Hosted on Cloudflare Workers static assets, configured in `wrangler.jsonc`.
+
+```bash
+npx wrangler deploy
+```
+
+`public/_headers` and `public/_redirects` are applied by Cloudflare. The redirects send
+URLs from the previous version of the site (`/portfolio`, `/blog`, `/contact`) to the home page.
