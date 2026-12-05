@@ -1,8 +1,8 @@
 # Pages from the previous version of the site
-/portfolio /#projects 302
-/portfolio/* /#projects 302
-/p/* /#projects 302
-/blog / 302
-/blog/* / 302
-/b/* / 302
-/contact / 302
+/portfolio /#projects 301
+/portfolio/* /#projects 301
+/p/* /#projects 301
+/blog / 301
+/blog/* / 301
+/b/* / 301
+/contact / 301
