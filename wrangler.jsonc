@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "matan-web",
+  "compatibility_date": "2026-12-01",
+  "routes": [{ "pattern": "matanmashraki.com", "custom_domain": true }],
+  "workers_dev": true,
+  "preview_urls": true,
+  "previews": {},
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
